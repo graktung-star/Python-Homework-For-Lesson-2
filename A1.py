@@ -1,0 +1,13 @@
+Raj = ("I am Raj and my birthday is on 3rd March.\n")
+Madhav = ("I am Madhav and my birthday is on 13th August.\n")
+Siddharth = ("I am Siddharth and my birthday is on 25th March.\n")
+Vikram = ("I am Vikram and my birthday is on 30th September.\n")
+Aditya = ("I am Aditya and my birthday is on 7rth December.\n")
+Pranav = ("I am Pranav and my birthday is on 19th February.\n")
+
+print(Raj)
+print(Madhav)
+print(Siddharth)
+print(Vikram)
+print(Aditya)
+print(Pranav)
